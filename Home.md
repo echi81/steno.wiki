@@ -1,6 +1,6 @@
 # Welcome to the **steno** wiki!
 
-I want to solve the problem: do you have a pen and paper?
+### Do you have a pen and paper?
 
 Taking notes, making reminders and setting dates on our modern devices is clumsy and bothersome. I remember when everything used be scribbled on pieces of paper somewhere. Sometime you just need to write something down then and there. As counterintuitive as it may seem, I stayed more organized then! What if we were able to have the same interaction with our note taking but we could harness the power of our devices and actually sort and organize these jumbled thoughts when it was convenient.
 
